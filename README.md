@@ -30,6 +30,8 @@ answer that scores there.
 Local check (13 public examples, official checker): ex1 scores 1.0; practice
 snapshots average 0.61 in-sample, 0.56 leave-one-snapshot-out, 7 of 12 pass
 the 0.4 bar out-of-sample, all three no-breakout weeks correctly empty.
+Re-recorded build (strict-transcripts entry): same model, rewritten in the
+recorded session; local check identical (9/13, practice mean 0.615).
 
 Deterministic: pure arithmetic, no randomness; two runs write identical
 bytes. Runs in ~0.2 s per snapshot, far inside the 2 s cap.
